@@ -9,6 +9,7 @@ Welcome to the MyRun wiki!
 * Facebook Integration 
 ** Login with Facebook
 ** Share on Facebook
+*** '''Status''' : InProgress 
 * Twitter & G+ Integration (as above)
 * Django Tutorial
 * Make a NodeJs Website
